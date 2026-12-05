@@ -1,0 +1,6 @@
+{
+  "appId": "com.kgarabara.zombix",
+  "appName": "Zombix Clone",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
